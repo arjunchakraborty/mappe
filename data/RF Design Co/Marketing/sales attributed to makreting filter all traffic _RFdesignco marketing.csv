@@ -1,0 +1,7 @@
+referring_channel,referring_category,referring_platform,referrer_url,referrer_source,referrer_path,referrer_name,referrer_host,orders,total_sales
+direct,,direct,,Direct,,,,146,2463.780
+instagram,social,meta,https://l.instagram.com/,Social,/,Instagram,l.instagram.com,14,241.400
+google,search,alphabet,https://www.google.com/,Search,/,Google,www.google.com,1,40.150
+linktr,,linktr,https://linktr.ee/,Unknown,/,Linktr,linktr.ee,1,34.870
+facebook,social,meta,http://m.facebook.com/,Social,/,Facebook,m.facebook.com,1,21.600
+shop_app,,shop_app,,Direct,,,,1,1.800

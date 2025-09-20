@@ -1,0 +1,11 @@
+product_id,product_name,category,price,stock_quantity,created_date,is_active
+1,Wireless Headphones,Electronics,99.99,50,2023-01-01,True
+2,Smart Watch,Electronics,299.99,25,2023-01-02,True
+3,Laptop Stand,Accessories,49.99,100,2023-01-03,True
+4,Bluetooth Speaker,Electronics,79.99,75,2023-01-04,True
+5,Phone Case,Accessories,19.99,200,2023-01-05,True
+6,Gaming Mouse,Electronics,59.99,60,2023-01-06,True
+7,Mechanical Keyboard,Electronics,149.99,40,2023-01-07,True
+8,USB-C Cable,Accessories,12.99,150,2023-01-08,True
+9,Monitor Stand,Accessories,89.99,80,2023-01-09,True
+10,Webcam,Electronics,129.99,30,2023-01-10,True

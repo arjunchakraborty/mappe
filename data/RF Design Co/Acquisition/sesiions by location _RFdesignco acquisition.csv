@@ -1,0 +1,451 @@
+location_country,location_region,location_city,total_visitors,total_sessions
+United States,Iowa,Council Bluffs,811,811
+United States,,,140,143
+United States,Massachusetts,Worcester,51,136
+United States,Massachusetts,Whitinsville,26,52
+Nigeria,Lagos,Lagos,41,48
+United States,Massachusetts,North Grafton,14,44
+United States,Washington,Gig Harbor,11,40
+United States,Oregon,Boardman,35,35
+United States,Virginia,Ashburn,35,35
+United States,South Carolina,North Charleston,34,34
+United States,Massachusetts,Boston,27,30
+United States,California,Los Angeles,29,29
+United States,Rhode Island,Pawtucket,9,27
+United States,Illinois,Chicago,21,24
+United States,Ohio,Columbus,23,23
+United States,New York,New York,18,22
+United States,Nevada,Las Vegas,11,21
+United States,Massachusetts,Leominster,9,17
+United States,Kentucky,Louisville,12,16
+Canada,Quebec,Montreal,15,15
+United States,California,Corona,13,13
+United States,Kansas,Overland Park,7,13
+United States,Massachusetts,Uxbridge,10,12
+United States,Massachusetts,Boylston,4,11
+United States,Massachusetts,Oxford,6,11
+United States,Massachusetts,Norwood,3,11
+United States,Massachusetts,Douglas,6,10
+Turkey,,,10,10
+United States,New York,Flushing,8,10
+United States,Massachusetts,Lowell,7,10
+United States,Massachusetts,Auburn,4,10
+France,Île-de-France,Franconville,10,10
+United States,Massachusetts,Plymouth,4,9
+United States,New York,Buffalo,9,9
+United States,Texas,Houston,7,9
+United States,Illinois,Joliet,2,9
+United States,California,San Francisco,9,9
+United States,Massachusetts,Southbridge,3,8
+United States,Colorado,Colorado Springs,8,8
+United States,Utah,St. George,7,7
+United Kingdom,England,Enfield,3,7
+United States,Rhode Island,Providence,6,7
+United States,Massachusetts,Framingham,6,7
+United States,Massachusetts,Brookfield,4,7
+United States,Massachusetts,Revere,4,6
+United States,New Jersey,Secaucus,6,6
+United States,Massachusetts,Marlborough,3,6
+United States,Massachusetts,Westford,4,6
+Indonesia,East Java,Surabaya,4,6
+United States,Maine,Dexter,2,6
+United States,North Carolina,Marion,1,6
+United States,Texas,Tomball,5,6
+Canada,Ontario,Hamilton,6,6
+United States,Virginia,Timberville,2,6
+United States,New York,Brooklyn,6,6
+United States,North Carolina,Charlotte,6,6
+France,Île-de-France,Paris,6,6
+United States,Massachusetts,Winchendon,2,6
+United States,Massachusetts,Grafton,6,6
+United States,Massachusetts,Stoughton,2,5
+United States,Texas,Dallas,5,5
+United States,District of Columbia,Washington,5,5
+United States,Massachusetts,Dorchester,2,5
+United Kingdom,England,London,5,5
+Israel,,,5,5
+United States,Utah,,4,5
+Saudi Arabia,Riyadh Region,Riyadh,5,5
+United States,Georgia,,3,5
+Japan,Tokyo,Tokyo,5,5
+United States,California,,3,4
+United States,Pennsylvania,Palmyra,4,4
+United States,Massachusetts,Clinton,2,4
+United States,Florida,Miami,4,4
+United States,Pennsylvania,Philadelphia,3,4
+United States,Pennsylvania,Mechanicsburg,2,4
+United States,Arizona,Tempe,4,4
+United States,Massachusetts,Malden,3,4
+United States,Massachusetts,Spencer,3,4
+Ireland,Leinster,Dublin,4,4
+United States,Massachusetts,Charlestown,2,4
+United States,Massachusetts,,3,4
+United States,Maryland,Prince Frederick,2,4
+Canada,British Columbia,Vancouver,4,4
+Philippines,Metro Manila,Makati City,1,4
+United States,Colorado,Arvada,2,4
+United States,Massachusetts,Sharon,2,4
+Canada,Quebec,Beauharnois,4,4
+United States,Massachusetts,Millbury,3,3
+United States,California,Sacramento,3,3
+United States,Connecticut,Torrington,1,3
+United States,Connecticut,Middletown,1,3
+Nigeria,Edo,Benin City,2,3
+United States,Michigan,Detroit,3,3
+United States,Rhode Island,Cranston,2,3
+United States,Arizona,Show Low,3,3
+Singapore,,,3,3
+United States,Massachusetts,Shrewsbury,3,3
+India,Odisha,Bhubaneswar,3,3
+United States,Florida,Tampa,2,3
+Mexico,Mexico City,Mexico City,3,3
+United States,Iowa,Iowa City,2,3
+Canada,Ontario,Toronto,3,3
+United States,Iowa,Des Moines,3,3
+United States,Maryland,Mount Airy,2,3
+United States,Maryland,Westminster,1,3
+United States,New Hampshire,Merrimack,2,3
+United States,Texas,Burleson,2,3
+United States,New Hampshire,Manchester,1,3
+United States,California,Riverside,3,3
+United States,Virginia,Tappahannock,3,3
+United States,Virginia,Manassas,2,3
+United States,Washington,,3,3
+United States,Massachusetts,Marblehead,2,3
+China,,,3,3
+United States,Washington,Seattle,3,3
+Russia,,,3,3
+United States,Texas,San Antonio,3,3
+United States,Texas,Los Fresnos,1,3
+United States,Ohio,Cincinnati,3,3
+United States,California,San Jose,3,3
+United States,Massachusetts,Waltham,2,3
+United States,Massachusetts,Quincy,2,2
+United States,Alaska,Wasilla,1,2
+United States,Oregon,Portland,1,2
+Germany,Hesse,Frankfurt am Main,2,2
+United States,California,San Diego,2,2
+United States,Massachusetts,Rehoboth,2,2
+Greece,Attica,Athens,1,2
+United States,Massachusetts,Monson,1,2
+United States,Virginia,Richmond,2,2
+United States,Massachusetts,Upton,1,2
+United States,Illinois,,2,2
+United States,New Jersey,Fair Lawn,1,2
+United States,Pennsylvania,Bethlehem,2,2
+United States,North Carolina,High Point,2,2
+India,Bihar,Patna,2,2
+Nigeria,,,2,2
+United States,Florida,Tallahassee,2,2
+United States,Maine,Augusta,2,2
+Ireland,Leinster,Clonee,2,2
+United States,Maine,Auburn,2,2
+United States,Massachusetts,Woburn,1,2
+United States,North Carolina,,2,2
+Australia,Victoria,Melbourne,2,2
+United States,Florida,,2,2
+United Kingdom,England,Manchester,1,2
+Brazil,Sao Paulo,São Paulo,2,2
+United Kingdom,Wales,Cardiff,2,2
+India,Rajasthan,Jaipur,2,2
+United States,Pennsylvania,Greensburg,1,2
+China,Sichuan,Chengdu,2,2
+Spain,Valencia,Valencia,1,2
+United States,New Jersey,Glassboro,2,2
+United States,West Virginia,Shepherdstown,2,2
+United States,Florida,Melbourne,1,2
+United States,Missouri,St Louis,2,2
+Argentina,Buenos Aires,Buenos Aires,2,2
+United States,Rhode Island,Warwick,1,2
+United States,Connecticut,Woodbury,1,2
+United States,Oklahoma,Bixby,2,2
+United States,Massachusetts,Northbridge,2,2
+Brazil,Rio de Janeiro,Rio de Janeiro,2,2
+United States,Massachusetts,Pittsfield,1,2
+Finland,South Karelia Region,Lappeenranta,2,2
+United States,Vermont,Brattleboro,2,2
+Colombia,Antioquia,Envigado,1,2
+United States,Massachusetts,Chicopee,2,2
+,,,1,2
+Canada,Ontario,Ottawa,2,2
+Canada,,,2,2
+Ireland,,,2,2
+United States,Ohio,North Royalton,1,2
+France,,,2,2
+United States,Massachusetts,South Yarmouth,2,2
+Thailand,Bangkok,Bangkok,2,2
+United States,Florida,Eustis,1,2
+Malaysia,Kuala Lumpur,Kuala Lumpur,2,2
+India,,,2,2
+Poland,Mazovia,Warsaw,2,2
+United States,Florida,The Villages,2,2
+Australia,New South Wales,Sydney,2,2
+United States,Massachusetts,Chelsea,1,2
+United States,Missouri,Kansas City,2,2
+United States,New York,Yonkers,1,2
+United States,Nebraska,Kearney,2,2
+United States,Massachusetts,Rutland,1,2
+Puerto Rico,,San Juan,2,2
+United States,Massachusetts,Brookline,1,2
+United States,Connecticut,,2,2
+United States,California,Camarillo,1,2
+Italy,Lombardy,Milan,1,2
+United States,Ohio,,2,2
+United States,California,Lakehead,1,2
+United States,Kentucky,Burlington,1,2
+United States,Connecticut,Tolland,1,2
+United States,Massachusetts,Billerica,2,2
+United States,Rhode Island,Bristol,1,2
+United States,Georgia,Savannah,1,1
+Canada,British Columbia,Surrey,1,1
+United States,Minnesota,Morris,1,1
+United States,Minnesota,Saint Paul,1,1
+United States,Rhode Island,North Smithfield,1,1
+Australia,Queensland,Sunshine Coast,1,1
+United States,New Jersey,Marlton,1,1
+United States,Kansas,Olathe,1,1
+United States,Georgia,Woodstock,1,1
+United States,Illinois,Wilmette,1,1
+United States,Pennsylvania,Scranton,1,1
+United States,California,Los Altos,1,1
+Austria,Vienna,Vienna,1,1
+United States,Texas,Fort Worth,1,1
+China,Shanghai,Shanghai,1,1
+Germany,Land Berlin,Berlin,1,1
+United States,Ohio,Avon Lake,1,1
+United States,New York,Syracuse,1,1
+United States,New Jersey,Port Republic,1,1
+Sweden,Halland County,Hyltebruk,1,1
+United Arab Emirates,Abu Dhabi,Abu Dhabi,1,1
+United States,New Hampshire,Nashua,1,1
+Nigeria,Oyo State,Ibadan,1,1
+United States,Maryland,Laurel,1,1
+United States,California,Winchester,1,1
+United States,New Jersey,,1,1
+United States,New York,Albany,1,1
+United States,Texas,Dayton,1,1
+United States,Washington,Bellevue,1,1
+United States,Georgia,Conyers,1,1
+Mexico,Mexico City,Gustavo Adolfo Madero,1,1
+United States,Iowa,Milford,1,1
+United States,Florida,Cocoa Beach,1,1
+United States,Massachusetts,Sutton,1,1
+Turkey,Istanbul,Istanbul,1,1
+United States,Kentucky,Lexington,1,1
+United States,New Hampshire,New Boston,1,1
+Canada,Ontario,Pickering,1,1
+United States,Massachusetts,Lunenburg,1,1
+United States,Tennessee,Soddy-Daisy,1,1
+United States,Minnesota,Farmington,1,1
+Philippines,Caraga,Butuan,1,1
+United States,Idaho,Caldwell,1,1
+United States,California,Santa Clara,1,1
+United States,Georgia,Athens,1,1
+Italy,Campania,Forio,1,1
+United States,Ohio,Geneva,1,1
+United States,New York,Carmel,1,1
+United States,Massachusetts,Franklin,1,1
+United States,Washington,Auburn,1,1
+United States,Massachusetts,Weston,1,1
+United States,Virginia,Alexandria,1,1
+United States,Colorado,Parker,1,1
+United States,Illinois,Westville,1,1
+United States,Texas,El Paso,1,1
+Sweden,Västmanland County,Västerås,1,1
+United States,Utah,Salt Lake City,1,1
+United States,Florida,Wellington,1,1
+United States,Maine,Skowhegan,1,1
+United States,Florida,Neptune Beach,1,1
+United States,Michigan,Ann Arbor,1,1
+United Kingdom,England,Brentwood,1,1
+South Africa,Western Cape,George,1,1
+Malaysia,Selangor,Shah Alam,1,1
+United States,North Carolina,Statesville,1,1
+Puerto Rico,,,1,1
+United States,North Carolina,Oak Island,1,1
+United States,New Hampshire,Milford,1,1
+Canada,Ontario,Thornhill,1,1
+Canada,Ontario,Windsor,1,1
+United States,Kansas,Liberal,1,1
+United States,Minnesota,Circle Pines,1,1
+United States,Tennessee,Oak Ridge,1,1
+United States,Maryland,Elkridge,1,1
+United States,Tennessee,Knoxville,1,1
+United States,Pennsylvania,York,1,1
+United States,California,Lawndale,1,1
+United States,Idaho,Boise,1,1
+Philippines,Bicol,Legazpi,1,1
+United States,Wisconsin,New Berlin,1,1
+Philippines,Central Luzon,Angeles City,1,1
+United States,South Carolina,Greenville,1,1
+United States,California,Playa Vista,1,1
+United States,Washington,Spokane,1,1
+United States,California,Santa Barbara,1,1
+United States,Massachusetts,Lynn,1,1
+United States,New York,Grand Island,1,1
+United States,Oklahoma,Piedmont,1,1
+United States,New York,Cortland,1,1
+United States,Ohio,Dayton,1,1
+United States,New York,West Chazy,1,1
+United States,Georgia,Cumming,1,1
+United States,New York,Medford,1,1
+United States,Massachusetts,Northborough,1,1
+Canada,Ontario,Whitby,1,1
+United States,Massachusetts,Natick,1,1
+United States,Washington,Tacoma,1,1
+United States,Massachusetts,Holden,1,1
+United States,Virginia,Chesterfield,1,1
+United States,Montana,Great Falls,1,1
+United States,Virginia,Arlington,1,1
+United States,Texas,Justin,1,1
+United States,Connecticut,Redding,1,1
+United States,Utah,South Jordan,1,1
+United States,Illinois,Schaumburg,1,1
+United States,Texas,North Richland Hills,1,1
+United States,Illinois,Plainfield,1,1
+United States,Michigan,East Leroy,1,1
+Finland,Uusimaa,Helsinki,1,1
+Argentina,,,1,1
+India,Kerala,Kollam,1,1
+United States,Massachusetts,Walpole,1,1
+India,Jharkhand,Ranchi,1,1
+Bulgaria,Sofia-Capital,Sofia,1,1
+United States,Louisiana,River Ridge,1,1
+United States,Georgia,Decatur,1,1
+Germany,Bavaria,Bamberg,1,1
+United States,Rhode Island,Woonsocket,1,1
+South Korea,Gyeonggi-do,Seongnam-si,1,1
+United States,North Carolina,Wadesboro,1,1
+Ukraine,Kyiv City,Kyiv,1,1
+United States,Louisiana,Gonzales,1,1
+United States,Connecticut,Avon,1,1
+United States,Pennsylvania,Washington,1,1
+Nigeria,FCT,Abuja,1,1
+India,Tamil Nadu,Coimbatore,1,1
+Canada,Ontario,Nestleton Station,1,1
+United States,Arizona,Mesa,1,1
+United States,Washington,Kent,1,1
+United States,North Carolina,Chapel Hill,1,1
+United States,New Hampshire,Madison,1,1
+United States,Kentucky,Mount Washington,1,1
+United States,Massachusetts,Stoneham,1,1
+Canada,Ontario,,1,1
+United States,Minnesota,Plymouth,1,1
+United States,New Hampshire,Durham,1,1
+United States,Massachusetts,Buzzards Bay,1,1
+United States,New Hampshire,Litchfield,1,1
+United States,Georgia,Saint Simons Island,1,1
+United States,Tennessee,Benton,1,1
+United States,Maryland,Abingdon,1,1
+United States,Tennessee,Clarksville,1,1
+Philippines,Central Luzon,San Fernando City,1,1
+United States,Tennessee,Dandridge,1,1
+United States,Maryland,Riverdale Park,1,1
+United States,Mississippi,Madison,1,1
+United States,Colorado,Lakewood,1,1
+China,Zhejiang,Hangzhou,1,1
+United States,Maryland,Hyattsville,1,1
+China,Guangdong,Shenzhen,1,1
+United States,Maryland,Silver Spring,1,1
+Philippines,Central Visayas,Lahug,1,1
+United States,Idaho,Twin Falls,1,1
+United States,California,Temecula,1,1
+United States,Connecticut,Wethersfield,1,1
+United States,California,Manteca,1,1
+United States,South Carolina,Lake City,1,1
+United States,District of Columbia,,1,1
+United States,Wyoming,Cheyenne,1,1
+United States,California,Bonita,1,1
+United States,Connecticut,Southington,1,1
+Philippines,Cordillera,La Trinidad,1,1
+United States,Indiana,Richmond,1,1
+Kosovo,,Pristina,1,1
+United States,Ohio,Cuyahoga Falls,1,1
+Morocco,Rabat-Sale-Kenitra,Rabat,1,1
+United States,Massachusetts,Salem,1,1
+United States,New York,Staten Island,1,1
+United States,Massachusetts,Chelmsford,1,1
+Italy,Apulia,Bari,1,1
+United States,Georgia,Glennville,1,1
+United States,New York,Ellenville,1,1
+United States,Ohio,Mason,1,1
+United States,New York,New City,1,1
+United States,New Jersey,Villas,1,1
+United States,New York,Nanuet,1,1
+United States,Massachusetts,Westminster,1,1
+Taiwan,Taipei City,Taipei,1,1
+United States,Colorado,Castle Rock,1,1
+Taiwan,Taichung City,Taichung,1,1
+United States,Texas,Lake Jackson,1,1
+United States,New York,Huntington,1,1
+United States,New Jersey,Trenton,1,1
+Russia,Moscow,Moscow,1,1
+United States,Texas,Lubbock,1,1
+Russia,Moscow Oblast,Khimki,1,1
+United States,Pennsylvania,Saint Marys,1,1
+United States,New Jersey,Boonton,1,1
+United States,Texas,Prosper,1,1
+Vietnam,Tinh Binh GJinh,Qui Nhon,1,1
+United States,New Jersey,Ridgefield Park,1,1
+Vietnam,Hanoi,Hanoi,1,1
+United States,Texas,Brownsville,1,1
+Belgium,Brussels Capital,Brussels,1,1
+United States,Indiana,Columbus,1,1
+Brazil,Federal District,Brasília,1,1
+United States,Texas,Allen,1,1
+Netherlands,Gelderland,Nijmegen,1,1
+United States,Connecticut,East Hartford,1,1
+United States,Illinois,Aurora,1,1
+United States,Texas,Pflugerville,1,1
+United States,Illinois,Rockford,1,1
+United States,Pennsylvania,South Park Township,1,1
+Switzerland,Aargau,Unterlunkhofen,1,1
+United States,Massachusetts,Centerville,1,1
+United States,Illinois,Oak Park,1,1
+United States,Utah,Lehi,1,1
+United States,Illinois,Berwyn,1,1
+United States,Texas,Humble,1,1
+United States,Illinois,Woodridge,1,1
+United States,Pennsylvania,Lafayette Hill,1,1
+United States,Florida,Odessa,1,1
+United States,Maine,York Village,1,1
+India,Gujarat,Vallabh Vidyanagar,1,1
+United States,Delaware,Wilmington,1,1
+United States,Florida,Cape Coral,1,1
+United States,Maine,New Sharon,1,1
+United States,Oregon,Klamath Falls,1,1
+United States,Michigan,Imlay City,1,1
+United States,Florida,Weston,1,1
+Canada,British Columbia,Langley,1,1
+India,Tamil Nadu,Kodambakkam,1,1
+United States,Massachusetts,Brockton,1,1
+United States,Florida,St. Petersburg,1,1
+United States,Maine,Georgetown,1,1
+India,Uttar Pradesh,Lucknow,1,1
+United States,Colorado,Aurora,1,1
+Germany,Lower Saxony,Hanover,1,1
+Canada,Alberta,,1,1
+India,Uttar Pradesh,Kanpur,1,1
+United States,Vermont,Manchester Center,1,1
+United Kingdom,England,Sheffield,1,1
+Canada,Quebec,Gatineau,1,1
+United Kingdom,England,Wednesbury,1,1
+United States,Michigan,Lapeer,1,1
+United Kingdom,England,Lancaster,1,1
+United States,Massachusetts,Haverhill,1,1
+Chile,,,1,1
+United States,North Carolina,Garner,1,1
+Spain,Aragon,Cuarte de Huerva,1,1
+India,Maharashtra,Mumbai,1,1
+Nigeria,Niger State,Suleja,1,1
+United States,Georgia,Hortense,1,1
+Australia,South Australia,Adelaide,1,1
+United States,Nebraska,Lincoln,1,1
+United States,Massachusetts,Newton,1,1
+United States,Nebraska,,1,1
+United States,Missouri,Barnhart,1,1
+United States,Indiana,Mitchell,1,1
+United States,Georgia,Jefferson,1,1
+United States,New Jersey,Swedesboro,1,1
+United States,North Carolina,Thomasville,1,1
+United States,New Hampshire,Concord,1,1

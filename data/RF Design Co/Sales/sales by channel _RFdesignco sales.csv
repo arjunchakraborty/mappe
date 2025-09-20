@@ -1,0 +1,6 @@
+api_client_title,orders,gross_sales,discounts,returns,net_sales,shipping,taxes,total_sales
+Online Store,43,1117.190,-87.090,0.000,1030.100,6.000,32.700,1068.800
+Draft Orders,5,944.500,-69.000,0.000,875.500,0.000,1.760,877.260
+Store Importer,59,464.200,-12.850,0.000,451.350,80.220,0.000,531.570
+Shop,53,234.000,0.000,0.000,234.000,6.000,0.760,240.760
+Facebook & Instagram,3,80.970,0.000,0.000,80.970,0.000,1.110,82.080

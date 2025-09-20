@@ -1,0 +1,5 @@
+ua_form_factor,total_visitors,total_sessions,avg_duration,total_bounce_rate,total_carts,total_checkouts,total_conversion,total_orders_placed
+Desktop,1391,1483,39.407956844s,0.90087,13,7,0.00337,5
+Mobile,619,1027,2m10.481986368s,0.51217,63,119,0.07789,80
+Other,26,26,11.807692307s,0.76923,0,0,0,0
+Tablet,12,12,26s,0.5,0,0,0,0

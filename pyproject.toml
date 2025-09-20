@@ -1,0 +1,25 @@
+[project]
+name = "mappe"
+version = "0.1.0"
+description = "CLI to read PDFs, chunk text, embed, and store in Chroma"
+authors = [{name = "You"}]
+requires-python = ">=3.10"
+dependencies = [
+  "sentence-transformers>=2.6.1",
+  "chromadb>=0.5.5",
+  "pypdf>=4.2.0",
+  "pdfminer.six>=20231228",
+  "typer>=0.12.5",
+  "python-dotenv>=1.0.1",
+  "tqdm>=4.66.4",
+  "rich>=13.7.1",
+  "httpx>=0.27.0",
+  "pandas>=2.2.2",
+  "mcp>=1.13.1",
+  "setuptools>=40.8.0"
+]
+[project.scripts]
+mappe = "mappe.cli:main"
+mappe-mcp-pandas = "mappe.mcp.pandas_server:main"
+[tool.setuptools.packages.find]
+where=["src"]

@@ -1,0 +1,102 @@
+[
+  {
+    "order_id": "ORD-001",
+    "customer_id": 1,
+    "product_name": "Wireless Headphones",
+    "quantity": 2,
+    "unit_price": 99.99,
+    "total_amount": 199.98,
+    "order_date": "2023-12-01",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-002",
+    "customer_id": 2,
+    "product_name": "Smart Watch",
+    "quantity": 1,
+    "unit_price": 299.99,
+    "total_amount": 299.99,
+    "order_date": "2023-11-28",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-003",
+    "customer_id": 3,
+    "product_name": "Laptop Stand",
+    "quantity": 1,
+    "unit_price": 49.99,
+    "total_amount": 49.99,
+    "order_date": "2023-10-15",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-004",
+    "customer_id": 4,
+    "product_name": "Bluetooth Speaker",
+    "quantity": 3,
+    "unit_price": 79.99,
+    "total_amount": 239.97,
+    "order_date": "2023-12-05",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-005",
+    "customer_id": 5,
+    "product_name": "Phone Case",
+    "quantity": 1,
+    "unit_price": 19.99,
+    "total_amount": 19.99,
+    "order_date": "2023-08-20",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-006",
+    "customer_id": 6,
+    "product_name": "Gaming Mouse",
+    "quantity": 2,
+    "unit_price": 59.99,
+    "total_amount": 119.98,
+    "order_date": "2023-12-10",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-007",
+    "customer_id": 7,
+    "product_name": "Mechanical Keyboard",
+    "quantity": 1,
+    "unit_price": 149.99,
+    "total_amount": 149.99,
+    "order_date": "2023-11-30",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-008",
+    "customer_id": 8,
+    "product_name": "USB-C Cable",
+    "quantity": 2,
+    "unit_price": 12.99,
+    "total_amount": 25.98,
+    "order_date": "2023-09-15",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-009",
+    "customer_id": 9,
+    "product_name": "Monitor Stand",
+    "quantity": 1,
+    "unit_price": 89.99,
+    "total_amount": 89.99,
+    "order_date": "2023-12-08",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-010",
+    "customer_id": 10,
+    "product_name": "Webcam",
+    "quantity": 1,
+    "unit_price": 129.99,
+    "total_amount": 129.99,
+    "order_date": "2023-11-25",
+    "status": "completed"
+  }
+]
